@@ -55,3 +55,12 @@ Hoje, 26/11 realizamos as divisões finais de tarefas do projeto para continuarm
 
 ## 27/11
 Hoje avançamos nas funcionalidades de autenticação, perfis, publicações e rede profissional, além de melhorias na infraestrutura, nos backups e no monitoramento; também alinhamos os próximos passos das integrações entre frontend, backend e serviços externos.
+
+# 30/11
+Hoje avançamos no backend da rede social: implementamos criação, edição, exclusão e consulta de publicações, suporte a mídias e projetos, feed paginado, reações e seguir/deixar de seguir perfis. Também ajustamos contratos e resolvemos conflitos entre branches.
+
+Aprendemos que branches paralelas podem conflitar ao alterar arquivos compartilhados, mesmo quando as tasks são diferentes.
+
+Decidimos criar cada branch a partir da main e atualizar sua base antes de integrar o PR.
+
+Revimos as validações e contratos de posts, feed, reações e follows para manter a API alinhada às mudanças integradas.
