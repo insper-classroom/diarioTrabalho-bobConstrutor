@@ -41,3 +41,11 @@ Aprendemos que a coordenação não quer ficar no meio entre quem contrata e que
 Decidimos dividir o projeto com o outro grupo: nós ficamos com a parte social e eles com a parte educacional.
 
 Revimos nossos planos de implementação, para não desenvolver funcionalidades que se repitam com as do outro grupo.
+
+Hoje, 30/11, avançamos no backend da rede social: implementamos criação, edição, exclusão e consulta de publicações, suporte a mídias e projetos, feed paginado, reações e seguir/deixar de seguir perfis. Também ajustamos contratos e resolvemos conflitos entre branches.
+
+Aprendemos que branches paralelas podem conflitar ao alterar arquivos compartilhados, mesmo quando as tasks são diferentes.
+
+Decidimos criar cada branch a partir da main e atualizar sua base antes de integrar o PR.
+
+Revimos as validações e contratos de posts, feed, reações e follows para manter a API alinhada às mudanças integradas.
