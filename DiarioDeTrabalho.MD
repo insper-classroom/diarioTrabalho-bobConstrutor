@@ -64,6 +64,7 @@ Aprendemos que branches paralelas podem conflitar ao alterar arquivos compartilh
 Decidimos criar cada branch a partir da main e atualizar sua base antes de integrar o PR.
 
 Revimos as validações e contratos de posts, feed, reações e follows para manter a API alinhada às mudanças integradas.
+
 ## 1/12
 Hoje avançamos na integração entre o frontend e os três módulos do backend. No frontend, concluímos e integramos o gerador de currículo ao perfil, com prévia alinhada ao formulário, exportação em PDF e possibilidade de anexar certificados às formações. Também ajustamos o layout do currículo e corrigimos a geração e o download do PDF no navegador.
 
@@ -74,6 +75,17 @@ O Identity recebeu ajustes de configurações e privacidade, suspensão de conta
 Investigamos a falha de inicialização da API no deploy. Reproduzimos localmente que a migration do Community V202612021001 falhava ao validar um banco que já tinha aplicado V202612021002. A correção foi feita na configuração compartilhada do Flyway para permitir migrations fora de ordem e integrada no PR #166, sem editar a migration já mesclada. Ainda precisamos confirmar o resultado de um novo deploy antes de considerar a falha resolvida em produção.
 
 Aprendemos que testar somente em banco vazio não revela toda falha de atualização: é importante reproduzir também o upgrade sobre um banco com migrations anteriores aplicadas.
+
+## 2/12
+Hoje avançamos em várias frentes do backend. No Community, integramos listas de seguidores e seguidos, notificações para convites e conexões aceitas, comentários, mensagens e eventos de candidaturas e vagas. Também concluímos o envio de push por FCM, a exclusão de notificações, o tratamento de relações com pessoas suspensas e a remoção de seguidores. Brenda ajustou o adaptador do Community para usar city no resumo de perfil.
+
+No Identity, avançamos na integração institucional de alunos, na validação dos tokens institucionais e na personalização da tela de login. No Opportunities, adicionamos filtros de vagas por cidade e empresa e passamos a aceitar a jornada de trabalho em texto. Também melhoramos o deploy do provedor de identidade e incluímos no CI uma verificação para detectar conflitos entre migrations.
+
+Aprendemos que o processamento idempotente precisa ser testado com a reentrega real dos eventos, e que o worker de push deve confirmar que o dispositivo ainda pertence ao destinatário antes de enviar. Também reforçamos a importância de verificar colisões de migrations para evitar problemas na integração e no deploy.
+
+Decidimos manter o conteúdo das mensagens fora do push, usar textos genéricos nas notificações e deixar o FCM desligado até que as credenciais do ambiente estejam configuradas. Também alinhamos publicações restritas para que sejam visíveis ao autor e a quem o segue.
+
+Revisamos os contratos OpenAPI e de eventos, os testes de reentrega e o comportamento de privacidade e visibilidade antes de integrar as mudanças.
 
 Decidimos preservar a migration existente e tratar a ordem de aplicação na configuração do Flyway. Também mantivemos os contratos do frontend como referência para alinhar as respostas e regras do backend.
 
