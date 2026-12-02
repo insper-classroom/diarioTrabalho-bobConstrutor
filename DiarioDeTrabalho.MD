@@ -64,3 +64,17 @@ Aprendemos que branches paralelas podem conflitar ao alterar arquivos compartilh
 Decidimos criar cada branch a partir da main e atualizar sua base antes de integrar o PR.
 
 Revimos as validações e contratos de posts, feed, reações e follows para manter a API alinhada às mudanças integradas.
+## 1/12
+Hoje avançamos na integração entre o frontend e os três módulos do backend. No frontend, concluímos e integramos o gerador de currículo ao perfil, com prévia alinhada ao formulário, exportação em PDF e possibilidade de anexar certificados às formações. Também ajustamos o layout do currículo e corrigimos a geração e o download do PDF no navegador.
+
+No backend, o Community avançou em publicações compartilhadas por mensagem, conversas ligadas a vagas, listagem e leitura de mensagens e várias partes das notificações: estrutura de dados, listagem paginada, contador de não lidas, marcação como lida, exclusão e cadastro de dispositivos para push. As rotas de notificação foram alinhadas ao contrato do frontend. O cadastro de dispositivos foi integrado no PR #165.
+
+O Identity recebeu ajustes de configurações e privacidade, suspensão de contas, áreas de atuação, mídia e exportação de dados pessoais. O Opportunities avançou em permissões de ações sobre vagas, áreas oficiais, habilidades compatíveis com candidatos, tratamento de contas suspensas e exportação de dados.
+
+Investigamos a falha de inicialização da API no deploy. Reproduzimos localmente que a migration do Community V202612021001 falhava ao validar um banco que já tinha aplicado V202612021002. A correção foi feita na configuração compartilhada do Flyway para permitir migrations fora de ordem e integrada no PR #166, sem editar a migration já mesclada. Ainda precisamos confirmar o resultado de um novo deploy antes de considerar a falha resolvida em produção.
+
+Aprendemos que testar somente em banco vazio não revela toda falha de atualização: é importante reproduzir também o upgrade sobre um banco com migrations anteriores aplicadas.
+
+Decidimos preservar a migration existente e tratar a ordem de aplicação na configuração do Flyway. Também mantivemos os contratos do frontend como referência para alinhar as respostas e regras do backend.
+
+Revisamos os contratos entre Identity, Community e Opportunities e a compatibilidade das entregas com os fluxos de perfil, currículo, mensagens, notificações e vagas.
