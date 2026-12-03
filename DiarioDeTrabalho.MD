@@ -98,4 +98,4 @@ No Identity, concluímos ajustes de perfil, vínculo estudantil, certificados de
 
 Definimos que publicações antigas de vagas permanecem como atualizações e que não haverá análise automática de fotos nem novidades de vagas sem uma fonte definida. As reações também foram alinhadas: apoiar projetos e parabenizar as demais novidades.
 
-A apresentação do projeto e as credenciais estão em preparação.
+A apresentação do projeto e as credenciais foram finalizadas, além do video de demonstração, guia de usuario, instruções para o deploy e documento de links e senhas relevantes.
