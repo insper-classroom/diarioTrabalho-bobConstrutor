@@ -64,6 +64,7 @@ Aprendemos que branches paralelas podem conflitar ao alterar arquivos compartilh
 Decidimos criar cada branch a partir da main e atualizar sua base antes de integrar o PR.
 
 Revimos as validações e contratos de posts, feed, reações e follows para manter a API alinhada às mudanças integradas.
+
 ## 1/12
 Hoje avançamos na integração entre o frontend e os três módulos do backend. No frontend, concluímos e integramos o gerador de currículo ao perfil, com prévia alinhada ao formulário, exportação em PDF e possibilidade de anexar certificados às formações. Também ajustamos o layout do currículo e corrigimos a geração e o download do PDF no navegador.
 
@@ -78,3 +79,12 @@ Aprendemos que testar somente em banco vazio não revela toda falha de atualiza�
 Decidimos preservar a migration existente e tratar a ordem de aplicação na configuração do Flyway. Também mantivemos os contratos do frontend como referência para alinhar as respostas e regras do backend.
 
 Revisamos os contratos entre Identity, Community e Opportunities e a compatibilidade das entregas com os fluxos de perfil, currículo, mensagens, notificações e vagas.
+
+##3/12
+Hoje concluímos o backend. No Community, alinhamos publicações e comentários ao contrato do frontend e implementamos tipos de publicação, texto alternativo para imagens, moderação, preferências de notificação e novidades da rede com reações. Também finalizamos os ajustes de conversas com empresas e as notificações de reações.
+
+No Identity, concluímos ajustes de perfil, vínculo estudantil, certificados de formação e cadastro com e-mail obrigatório. No Opportunities, finalizamos o alinhamento dos contratos de vagas, do histórico de validação e do cadastro empresarial com confirmação por código.
+
+Definimos que publicações antigas de vagas permanecem como atualizações e que não haverá análise automática de fotos nem novidades de vagas sem uma fonte definida. As reações também foram alinhadas: apoiar projetos e parabenizar as demais novidades.
+
+A apresentação do projeto e as credenciais estão em preparação.
